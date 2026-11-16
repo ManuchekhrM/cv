@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Манучехр Мелибаев — руководитель IT-проектов</title>
-<meta name="description" content="Руководитель IT-проектов и Product Owner в банковском финтехе. Три Scrum-команды до 21 человека, Core Banking, программа лояльности.">
+<meta name="description" content="Руководитель IT-проектов и Product Owner в банковском финтехе. До 4 команд разработки параллельно, до 21 человека, Core Banking, программа лояльности.">
 <link rel="alternate" hreflang="ru" href="https://melibaev.com/">
 <link rel="alternate" hreflang="en" href="https://melibaev.com/en.html">
 <link rel="canonical" href="https://melibaev.com/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#1F6B52">
+<meta name="theme-color" content="#009A44">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
@@ -22,9 +22,10 @@
   --ink: #1A2D29;
   --muted: #5A6F6A;
   --line: #D3DFD8;
-  --pine: #1F6B52;
-  --pine-soft: #E2EFE8;
-  --mint: #ECF5F0;
+  --pine: #009A44;
+  --pine-ink: #006341;
+  --pine-soft: #E0F2E7;
+  --mint: #EAF6EF;
   --gold: #D99A17;
   --gold-soft: #FBF0D6;
   --display: "Unbounded", system-ui, sans-serif;
@@ -33,7 +34,7 @@
 /* Светлая тема всегда по умолчанию; тёмная — только кнопкой ◐ */
 :root[data-theme="dark"] {
   --paper: #0F1B19; --surface: #162622; --ink: #E5EFEA; --muted: #98ADA6;
-  --line: #273B36; --pine: #6CC9A6; --pine-soft: #1A322C; --gold: #F0B941; --gold-soft: #3A2F14;
+  --line: #273B36; --pine: #2FC46E; --pine-ink: #4FD385; --pine-soft: #12301F; --gold: #F0B941; --gold-soft: #3A2F14;
   --mint: #13241F;
 }
 
@@ -43,7 +44,7 @@ body {
   margin: 0; background: var(--paper); color: var(--ink); overflow-x: clip;
   font: 400 17px/1.6 var(--text); -webkit-font-smoothing: antialiased;
 }
-a { color: var(--pine); }
+a { color: var(--pine-ink); }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
 .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
 h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.15; margin: 0; letter-spacing: -0.01em; }
@@ -60,7 +61,7 @@ section { padding: 72px 0; border-top: 1px solid var(--line); }
 .nav a.link { color: var(--muted); text-decoration: none; font-size: 15px; }
 .nav a.link:hover { color: var(--ink); }
 .btn { display: inline-flex; align-items: center; gap: 8px; font: 500 16px var(--text); padding: 12px 20px; border-radius: 999px; border: 1.5px solid var(--pine); background: var(--pine); color: var(--paper); cursor: pointer; text-decoration: none; }
-.btn.ghost { background: transparent; color: var(--pine); }
+.btn.ghost { background: transparent; color: var(--pine-ink); }
 .btn.small { padding: 8px 14px; font-size: 14px; }
 .btn:hover { filter: brightness(1.08); }
 .theme { background: none; border: 1px solid var(--line); color: var(--ink); width: 36px; height: 36px; border-radius: 50%; cursor: pointer; font-size: 16px; }
@@ -127,7 +128,7 @@ h2::before { content: ""; display: block; width: 44px; height: 4px; border-radiu
 .award img { display: block; width: 100%; height: auto; border-radius: 16px; }
 .award h3 { font-size: 24px; font-weight: 700; margin-bottom: 10px; }
 .award p { color: var(--muted); margin: 0; }
-.award .award-tag { display: inline-block; font-size: 14px; font-weight: 600; color: var(--pine); background: var(--pine-soft); padding: 4px 12px; border-radius: 999px; margin-bottom: 12px; }
+.award .award-tag { display: inline-block; font-size: 14px; font-weight: 600; color: var(--pine-ink); background: var(--pine-soft); padding: 4px 12px; border-radius: 999px; margin-bottom: 12px; }
 
 .mentor { margin-top: 16px; display: grid; grid-template-columns: auto 1fr; gap: 24px; align-items: center; background: var(--pine); color: var(--paper); border-radius: 22px; padding: 22px 30px; }
 .mentor > b { font-family: var(--display); font-size: 40px; line-height: 1; color: var(--gold); white-space: nowrap; }
@@ -152,7 +153,7 @@ h2::before { content: ""; display: block; width: 44px; height: 4px; border-radiu
 .case { display: grid; grid-template-columns: 1fr 1.05fr; gap: 56px; margin-top: 32px; align-items: start; }
 .steps { list-style: none; margin: 0; padding: 0; counter-reset: s; }
 .steps li { counter-increment: s; display: grid; grid-template-columns: 40px 1fr; gap: 14px; padding: 14px 0; transition: opacity .4s ease; }
-.steps li::before { content: counter(s); font-family: var(--display); font-weight: 700; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--pine-soft); color: var(--pine); }
+.steps li::before { content: counter(s); font-family: var(--display); font-weight: 700; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--pine-soft); color: var(--pine-ink); }
 .steps h3 { margin-bottom: 4px; }
 .steps p { color: var(--muted); margin: 0; }
 .funnel { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 24px; }
@@ -198,7 +199,7 @@ h2::before { content: ""; display: block; width: 44px; height: 4px; border-radiu
 .job h3 { grid-column: 1; }
 .job .where { grid-column: 1; color: var(--muted); font-size: 15px; }
 .job .when { grid-column: 2; grid-row: 1; color: var(--muted); font-size: 15px; white-space: nowrap; }
-.job .toggle { grid-column: 2; grid-row: 2; justify-self: end; color: var(--pine); font-size: 14px; }
+.job .toggle { grid-column: 2; grid-row: 2; justify-self: end; color: var(--pine-ink); font-size: 14px; }
 .job ul { margin: 0 0 18px; padding-left: 18px; max-width: 72ch; }
 .job li { margin-bottom: 8px; }
 .job .body[hidden] { display: none; }
@@ -225,7 +226,7 @@ h2::before { content: ""; display: block; width: 44px; height: 4px; border-radiu
   .app.reveal.in .phone { transform: rotate(3deg); }
 }
 .soon img { border-radius: 7px; }
-.soon-tag { display: inline-block; font-size: 14px; font-weight: 600; color: var(--pine); background: var(--surface); padding: 4px 12px; border-radius: 999px; margin-bottom: 12px; }
+.soon-tag { display: inline-block; font-size: 14px; font-weight: 600; color: var(--pine-ink); background: var(--surface); padding: 4px 12px; border-radius: 999px; margin-bottom: 12px; }
 .soon { display: inline-flex; align-items: center; gap: 10px; flex-wrap: nowrap; max-width: 100%; font-size: 15px; color: var(--ink); text-decoration: none; background: var(--gold-soft); border: 1px solid color-mix(in srgb, var(--gold) 40%, transparent); padding: 6px 14px 6px 6px; border-radius: 16px; margin-bottom: 18px; }
 .soon span { background: var(--gold); color: #fff; font-weight: 600; font-size: 13px; padding: 3px 10px; border-radius: 999px; }
 .soon:hover { border-color: var(--gold); }
@@ -242,7 +243,7 @@ h2::before { content: ""; display: block; width: 44px; height: 4px; border-radiu
 .edu { list-style: none; margin: 0; padding: 0; }
 .edu li { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; padding: 14px 0; border-top: 1px solid var(--line); }
 .edu li:first-child { border-top: 0; padding-top: 0; }
-.edu-deg { justify-self: start; font-size: 13px; font-weight: 600; color: var(--pine); background: var(--pine-soft); padding: 3px 10px; border-radius: 999px; margin-bottom: 6px; }
+.edu-deg { justify-self: start; font-size: 13px; font-weight: 600; color: var(--pine-ink); background: var(--pine-soft); padding: 3px 10px; border-radius: 999px; margin-bottom: 6px; }
 .edu-years { font-size: 14px; color: var(--muted); white-space: nowrap; }
 .edu strong { grid-column: 1 / -1; font-weight: 600; }
 .edu em { grid-column: 1 / -1; font-style: normal; color: var(--muted); font-size: 15px; }
@@ -250,7 +251,7 @@ h2::before { content: ""; display: block; width: 44px; height: 4px; border-radiu
 .contact { background: var(--pine); color: var(--paper); border-top: 0; }
 .contact h2 { color: var(--paper); }
 .contact .lead { color: color-mix(in srgb, var(--paper) 78%, var(--pine)); }
-.contact .btn { background: var(--paper); color: var(--pine); border-color: var(--paper); }
+.contact .btn { background: var(--paper); color: var(--pine-ink); border-color: var(--paper); }
 .contact .btn.ghost { background: transparent; color: var(--paper); }
 .icon-btn { width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center; background: var(--paper); transition: transform .2s ease; }
 .icon-btn svg { width: 30px; height: 30px; }
@@ -314,13 +315,13 @@ footer { padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
 /* Первый экран: сцена целиком, текст сверху и снизу */
 .hero { padding: 28px 0 56px; }
 .hero-grid { grid-template-columns: 1fr; }
-.hcard { position: relative; overflow: hidden; isolation: isolate; border-radius: 32px; background: #12392D; aspect-ratio: 1280 / 713; display: flex; flex-direction: column; justify-content: space-between; text-align: center; color: #F3F6F3; }
+.hcard { position: relative; overflow: hidden; isolation: isolate; border-radius: 32px; background: #006341; aspect-ratio: 1280 / 713; display: flex; flex-direction: column; justify-content: space-between; text-align: center; color: #F3F6F3; }
 .hcard picture, .hcard .hbg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .hcard .hbg { object-fit: cover; z-index: -2; }
 .hcard picture { z-index: -2; }
 .hcard::before { content: ""; position: absolute; inset: 0; z-index: -1; background:
-  linear-gradient(180deg, rgba(18,57,45,.96) 0%, rgba(18,57,45,.9) 12%, rgba(18,57,45,.35) 17%, rgba(18,57,45,0) 20%),
-  linear-gradient(0deg, #12392D 0%, rgba(18,57,45,.92) 20%, rgba(18,57,45,.45) 25%, rgba(18,57,45,0) 28%); }
+  linear-gradient(180deg, rgba(0,99,65,.96) 0%, rgba(0,99,65,.9) 12%, rgba(0,99,65,.35) 17%, rgba(0,99,65,0) 20%),
+  linear-gradient(0deg, #006341 0%, rgba(0,99,65,.94) 24%, rgba(0,99,65,.5) 29%, rgba(0,99,65,0) 33%); }
 .hcard .htop { padding: 24px 32px 0; }
 .hcard h1 { font: 700 44px/1.04 var(--display); letter-spacing: -.02em; color: #FFFFFF; margin: 0; text-shadow: 0 1px 2px rgba(0,0,0,.25); }
 .hcard h1 span { display: inline; }
@@ -328,7 +329,7 @@ footer { padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
 .hcard .role { color: #8FE0BE; font-weight: 500; font-size: 18px; margin: 0; max-width: none; }
 .hcard .lead { font-size: 15px; color: rgba(243,246,243,.88); margin: 0; max-width: none; }
 .hcard .actions { justify-content: center; margin-top: 2px; }
-.hcard .btn { background: #FFFFFF; color: #12392D; border-color: #FFFFFF; }
+.hcard .btn { background: #FFFFFF; color: #006341; border-color: #FFFFFF; }
 .hcard .btn.ghost { background: transparent; color: #FFFFFF; border-color: rgba(255,255,255,.6); }
 .hcard .soon { position: absolute; left: 22px; bottom: 22px; margin: 0; background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.25); color: #FFFFFF; backdrop-filter: blur(6px); }
 @media (max-width: 860px) {
@@ -339,8 +340,8 @@ footer { padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
 @media (max-width: 640px) {
   .hcard { aspect-ratio: 670 / 1160; border-radius: 24px; }
   .hcard::before { background:
-    linear-gradient(180deg, rgba(18,57,45,.94) 0%, rgba(18,57,45,.9) 31%, rgba(18,57,45,.3) 38%, rgba(18,57,45,0) 42%),
-    linear-gradient(0deg, #12392D 0%, rgba(18,57,45,.94) 27%, rgba(18,57,45,.45) 34%, rgba(18,57,45,0) 39%); }
+    linear-gradient(180deg, rgba(0,99,65,.94) 0%, rgba(0,99,65,.9) 31%, rgba(0,99,65,.3) 38%, rgba(0,99,65,0) 42%),
+    linear-gradient(0deg, #006341 0%, rgba(0,99,65,.94) 27%, rgba(0,99,65,.45) 34%, rgba(0,99,65,0) 39%); }
   .hcard .htop { padding: 20px 16px 0; }
   .hcard h1 { font-size: 30px; line-height: 1.05; }
   .hcard h1 span { display: block; }
@@ -360,15 +361,15 @@ footer { padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
 }
 
 /* Дизайн-ревью: заливки для тёмной темы */
-:root { --fill: #1F6B52; --on-fill: #F3F6F3; }
-:root[data-theme="dark"] { --fill: #1A4A3B; }
+:root { --fill: #006341; --on-fill: #F3F6F3; }
+:root[data-theme="dark"] { --fill: #0B4A30; }
 .mentor { background: var(--fill); color: var(--on-fill); }
 .mentor h3 { color: #FFFFFF; }
 .mentor p { color: color-mix(in srgb, var(--on-fill) 82%, transparent); }
 .contact { background: var(--fill); color: var(--on-fill); }
 .contact h2 { color: #FFFFFF; }
 .contact .lead { color: color-mix(in srgb, var(--on-fill) 80%, transparent); }
-.contact .btn { background: #FFFFFF; color: #12392D; border-color: #FFFFFF; }
+.contact .btn { background: #FFFFFF; color: #006341; border-color: #FFFFFF; }
 .contact .btn.ghost { background: transparent; color: #FFFFFF; border-color: rgba(255,255,255,.6); }
 .contact-line { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 18px 0 0; font-size: 15px; }
 .contact-line a { color: #FFFFFF; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
@@ -414,7 +415,7 @@ footer { padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
 .job .more { display: none; }
 @media (max-width: 640px) {
   .job ul.clamp li:nth-child(n+4) { display: none; }
-  .job .more { display: inline-flex; align-items: center; min-height: 44px; margin: -6px 0 16px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--pine); font: 600 14px var(--text); cursor: pointer; }
+  .job .more { display: inline-flex; align-items: center; min-height: 44px; margin: -6px 0 16px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--pine-ink); font: 600 14px var(--text); cursor: pointer; }
   .mentor { grid-template-columns: 1fr; gap: 10px; padding: 22px 20px; }
   .mentor > b { font-size: 34px; }
   .award img { max-height: 200px; object-fit: cover; }
@@ -427,7 +428,7 @@ footer { padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
 .proj p { max-width: 58ch; }
 .proj-shot { display: block; border-radius: 14px; overflow: hidden; box-shadow: 0 14px 34px rgba(26,45,41,.16); }
 .proj-shot img { display: block; width: 100%; height: auto; }
-.proj-link { display: inline-block; margin-top: 16px; font-weight: 600; color: var(--pine); }
+.proj-link { display: inline-block; margin-top: 16px; font-weight: 600; color: var(--pine-ink); }
 .soon-tag.live { background: var(--pine-soft); }
 .proj.server { grid-template-columns: 1fr; padding: 24px 32px; }
 .proj.server p { max-width: 90ch; }
@@ -440,33 +441,33 @@ footer { padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
 .pvis > img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
 .pvis-app { display: flex; justify-content: center; padding-top: 18px; }
 .pvis-app > img { width: 46%; height: auto; object-fit: initial; border-radius: 18px 18px 0 0; border: 6px solid #1A1F24; border-bottom: 0; box-shadow: 0 14px 30px rgba(26,45,41,.2); }
-.pvis-server { display: grid; place-items: center; background: #12392D; color: #FFFFFF; }
+.pvis-server { display: grid; place-items: center; background: #006341; color: #FFFFFF; }
 .pvis-server svg { width: 34%; height: auto; }
 .pbody { padding: 20px 22px 24px; display: flex; flex-direction: column; flex: 1; }
 .pbody h3 { font-size: 22px; margin-bottom: 8px; }
 .pbody p { color: var(--muted); }
 .pbody .soon-tag { align-self: flex-start; background: var(--pine-soft); }
 .pbody .tags { margin-top: auto; padding-top: 12px; }
-.pbody .proj-link { margin-top: 12px; font-weight: 600; color: var(--pine); }
+.pbody .proj-link { margin-top: 12px; font-weight: 600; color: var(--pine-ink); }
 @media (max-width: 960px) { .projects { grid-template-columns: 1fr; } .pvis { aspect-ratio: 16 / 9; } }
 
 /* «5+ лет» на первом экране */
-.hexp { position: absolute; bottom: 22px; right: 22px; z-index: 1; display: flex; align-items: center; gap: 10px; padding: 8px 16px 8px 12px; border-radius: 16px; background: rgba(18,57,45,.78); border: 1px solid rgba(255,255,255,.18); backdrop-filter: blur(6px); color: #FFFFFF; }
+.hexp { position: absolute; bottom: 22px; right: 22px; z-index: 1; display: flex; align-items: center; gap: 10px; padding: 8px 16px 8px 12px; border-radius: 16px; background: rgba(0,99,65,.78); border: 1px solid rgba(255,255,255,.18); backdrop-filter: blur(6px); color: #FFFFFF; }
 .hexp b { font: 700 36px/1 var(--display); color: #F0B941; }
 .hexp span { font-size: 14px; line-height: 1.25; max-width: 7.5em; text-align: left; }
 @media (max-width: 1000px) { .hexp { position: static; display: inline-flex; margin: 10px auto 0; } .hcard .htop { display: flex; flex-direction: column; align-items: center; } }
 
 .pvis-app { align-items: flex-start; }
 .pvis-app > img { width: 40%; align-self: flex-start; }
-.pvis-server { background: #0E2E24; }
+.pvis-server { background: #004D33; }
 .pvis-server svg { width: 100%; height: 100%; display: block; }
 
 /* Плашки первого экрана — единый размер и стиль */
 .hchips { position: absolute; left: 22px; right: 22px; bottom: 22px; display: flex; justify-content: space-between; pointer-events: none; z-index: 1; }
-.hchip { pointer-events: auto; display: inline-flex; align-items: center; gap: 12px; height: 60px; box-sizing: border-box; padding: 0 18px 0 16px; border-radius: 16px; background: rgba(18,57,45,.78); border: 1px solid rgba(255,255,255,.22); backdrop-filter: blur(6px); color: #FFFFFF; text-decoration: none; transition: border-color .2s, background .2s; }
+.hchip { pointer-events: auto; display: inline-flex; align-items: center; gap: 12px; height: 60px; box-sizing: border-box; padding: 0 18px 0 16px; border-radius: 16px; background: rgba(0,99,65,.78); border: 1px solid rgba(255,255,255,.22); backdrop-filter: blur(6px); color: #FFFFFF; text-decoration: none; transition: border-color .2s, background .2s; }
 .hchip b { font: 700 34px/1 var(--display); color: #F0B941; }
 .hchip span { font-size: 14px; line-height: 1.25; white-space: nowrap; text-align: left; }
-a.hchip:hover { border-color: #F0B941; background: rgba(18,57,45,.92); }
+a.hchip:hover { border-color: #F0B941; background: rgba(0,99,65,.92); }
 a.hchip::after { content: "→"; color: #F0B941; font-size: 18px; margin-left: 2px; }
 #projects { scroll-margin-top: 90px; }
 @media (max-width: 1000px) { .hchips { position: static; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 10px; } .hchip { height: 56px; } }
@@ -478,12 +479,24 @@ a.hchip::after { content: "→"; color: #F0B941; font-size: 18px; margin-left: 2
 @media (max-width: 860px) { .bigs { flex-direction: row; gap: 20px; } .bigs .big { flex: 1; } .bigs .big + .big { padding: 0 0 0 20px; border-top: 0; border-left: 1px solid var(--line); } }
 
 /* Опыт: заметная кнопка раскрытия */
-.job .toggle { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px 6px 14px; border-radius: 999px; background: var(--pine-soft); border: 1px solid color-mix(in srgb, var(--pine) 30%, transparent); color: var(--pine); font-weight: 600; font-size: 14px; white-space: nowrap; transition: background .2s, color .2s; }
+.job .toggle { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px 6px 14px; border-radius: 999px; background: var(--pine-soft); border: 1px solid color-mix(in srgb, var(--pine) 30%, transparent); color: var(--pine-ink); font-weight: 600; font-size: 14px; white-space: nowrap; transition: background .2s, color .2s; }
 .job .toggle::after { content: ""; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform .25s; }
 .job > button[aria-expanded="true"] .toggle::after { transform: translateY(2px) rotate(-135deg); }
 .job > button:hover .toggle, .job > button:focus-visible .toggle { background: var(--pine); color: var(--paper); }
-.job > button:hover h3 { color: var(--pine); }
+.job > button:hover h3 { color: var(--pine-ink); }
 @media (max-width: 760px) { .job .toggle { margin-top: 6px; } }
+
+/* кнопки: глубокий зелёный */
+.btn { background: var(--pine-ink); border-color: var(--pine-ink); }
+.btn:hover { background: var(--pine); border-color: var(--pine); filter: none; }
+.btn.ghost { background: transparent; }
+.btn.ghost:hover { background: var(--pine-soft); }
+.lang a[aria-current], .switch button[aria-pressed="true"] { background: var(--pine-ink); }
+
+
+/* Низ первого экрана: белый текст */
+.hcard .role, .hcard .lead { color: #FFFFFF; text-shadow: 0 1px 4px rgba(0,50,32,.7); }
+@media (min-width: 1001px) { .hcard .lead { margin-bottom: 14px; } .hcard .hbottom { gap: 6px; } }
 </style>
 </head>
 <body>
@@ -512,9 +525,9 @@ a.hchip::after { content: "→"; color: #F0B941; font-size: 18px; margin-left: 2
         <h1><span>Манучехр</span> <span>Мелибаев</span></h1>
       </div>
       <div class="hbottom">
-        <div class="hchips"><a class="hchip" href="#projects"><b>3</b><span>своих проекта,<br>2 уже запущены</span></a><div class="hchip"><b>5+</b><span>лет<br>в банковском IT</span></div></div>
+        <div class="hchips"><a class="hchip" href="#career"><b>4</b><span>команды разработки<br>параллельно, до 21 чел.</span></a><div class="hchip"><b>5+</b><span>лет<br>в IT-проектах</span></div></div>
         <p class="role">Руководитель IT-проектов · Product Owner</p>
-        <p class="lead">5+ лет веду команды разработки: от Alif Business до программы лояльности банка Эсхата.</p>
+        <p class="lead">5+ лет веду IT-проекты, с 2022 года — в банках: от ядра банковской системы Алиф Банка до программы лояльности банка Эсхата.</p>
         <div class="actions">
           <a class="btn" href="#contact">Связаться</a>
           <a class="btn ghost" href="cv-melibaev.pdf" download="CV_Мелибаев_Манучехр.pdf">Скачать PDF</a>
@@ -531,10 +544,9 @@ a.hchip::after { content: "→"; color: #F0B941; font-size: 18px; margin-left: 2
       </div>
       <div class="panels">
       <div class="panel on" role="tabpanel" id="p-people" aria-labelledby="t-people">
-        <div class="bigs"><div class="big"><span data-count="4">4</span><small>команды разработки вёл параллельно</small></div><div class="big"><span data-count="21">21</span><small>человек в командах банковской системы (АБС)</small></div></div>
+        <div class="big"><span data-count="11">11</span><small>человек в моей команде сейчас: разработка, аналитика, дизайн, тестирование</small></div>
         <ul>
-          <li>Сейчас веду команду из 11 человек.</li>
-          <li>Веду наставничество двух Product Owner: помогаю им расти в бизнесе и технической части.</li>
+          <li>В Алифе вёл 4 команды на разных направлениях банковской системы: снимал блокеры и решал спорные вопросы с бизнесом и смежными службами.</li>
           <li>Договариваюсь о приоритетах между командами разработки всего банка, чтобы общие задачи решались быстро.</li>
         </ul>
       </div>
@@ -566,7 +578,7 @@ a.hchip::after { content: "→"; color: #F0B941; font-size: 18px; margin-left: 2
     <h2>Результаты в цифрах</h2>
     <div class="results">
       <div class="result reveal from-left"><b data-count="90" data-prefix="−70–" data-suffix="%">−70–90%</b><div>ручной отчётности и сверок в Alif Business — цифровом банке для предпринимателей<span>Алиф Банк</span></div></div>
-      <div class="result reveal from-right"><b data-count="200" data-prefix="+" data-suffix="%">+200%</b><div>участников программы «Рекомендуйте и заработайте» за месяц: теперь друга можно пригласить прямо из денежного перевода<span>Банк Эсхата</span></div></div>
+      <div class="result reveal from-right"><b data-count="5.6" data-prefix="×" data-dec="1">×5,6</b><div>больше клиентов приглашают друзей в программе «Рекомендуйте и заработайте»: теперь друга можно позвать прямо из денежного перевода<span>Банк Эсхата</span></div></div>
       <div class="result reveal from-left"><b data-count="25" data-prefix="−" data-suffix="%">−25%</b><div>ручных операционных процессов за счёт автоматизации<span>Алиф Банк</span></div></div>
       <div class="result reveal from-right"><b data-count="2" data-prefix="×">×2</b><div>доля клиентов, которые зашли в программу «Рекомендуйте и заработайте» и пригласили друга<span>Банк Эсхата</span></div></div>
       <div class="result reveal from-left"><b data-count="95" data-prefix="&gt;" data-suffix="%">&gt;95%</b><div>релизов вышли в срок без серьёзных сбоев у клиентов<span>Алиф Банк</span></div></div>
@@ -639,10 +651,10 @@ a.hchip::after { content: "→"; color: #F0B941; font-size: 18px; margin-left: 2
         <div class="body">
           <ul>
             <li>Руковожу командой из 11 человек: разработчики (серверная часть, банковская система ЦФТ, iOS и Android), тестировщик, дизайнер, бизнес- и data-аналитик, менеджер по развитию продукта; в подчинении менеджер и аналитики. Отвечаем за всё, что удерживает клиентов в банке: кешбэк, бонусы, «Рекомендуйте и заработайте», игровые механики в приложении, разные условия для разных групп клиентов.</li>
-            <li>Веду наставничество двух Product Owner других команд банка: помогаю им расти в бизнесе и технической части.</li>
+            <li>Веду наставничество двух Product Owner других команд банка.</li>
             <li>По своей инициативе ввёл планирование задач на квартал вперёд — все стратегические инициативы квартала выполнены в срок.</li>
-            <li>Перезапустил программу «Рекомендуйте и заработайте» по итогам исследования клиентов: участников +200% за месяц, приглашающих +425%, доля пригласивших друга среди зашедших выросла с 9,6% до 19,1%. Запустил индивидуальные промокоды для компаний-партнёров, чтобы привлекать клиентов друг друга.</li>
-            <li>Управляю экономикой программы лояльности: доходы и расходы (P&amp;L), стоимость привлечения клиента (CAC); решаю, какие механики оставить, убрать или усилить. Сократил бюджет на кешбэк на 14%: разобрал, за какие покупки банк платил без пользы для себя, и изменил правила начисления по категориям покупок.</li>
+            <li>Перезапустил программу «Рекомендуйте и заработайте» по итогам исследования клиентов: после перезапуска приглашающих стало в 5,6 раза больше, заходов в раздел — в 2,8 раза, доля пригласивших друга среди зашедших выросла с 9,6% до 19,1%. Запустил индивидуальные промокоды для компаний-партнёров, чтобы привлекать клиентов друг друга.</li>
+            <li>Управляю экономикой программы лояльности: планирую бюджет, доходы и расходы (P&amp;L), стоимость привлечения клиента (CAC); ищу экономию так, чтобы условия для клиентов становились лучше, а не хуже; решаю, какие механики оставить, убрать или усилить. Сократил бюджет на кешбэк на 14%: разобрал, за какие покупки банк платил без пользы для себя, и изменил правила начисления по категориям покупок.</li>
             <li>По своей инициативе разработал единое внутреннее положение о кешбэке для всего банка; согласовал «Рекомендуйте и заработайте» со службой операционных рисков.</li>
             <li>Выстроил исследование клиентов до разработки (Discovery): опросы в отделениях, наблюдение за работой отделений, разбор задач клиента (Jobs-to-be-Done), проверка гипотез.</li>
             <li>Договариваюсь о приоритетах между командами разработки всего банка, чтобы общие задачи решались быстро.</li>
@@ -656,7 +668,8 @@ a.hchip::after { content: "→"; color: #F0B941; font-size: 18px; margin-left: 2
         <button type="button" aria-expanded="false"><h3><img class="logo" src="img/logo-alif.svg" alt="Алиф Банк" width="60" height="22">IT Project Manager, Core Banking System</h3><span class="when">янв 2024 — апр 2025</span><span class="where">ОАО «Алиф Банк», Душанбе</span><span class="toggle">Подробнее</span></button>
         <div class="body" hidden>
           <ul>
-            <li>Руководил тремя Scrum-командами (в пик — четырьмя параллельно), всего до 21 человека (разработчики, аналитики, тестировщики); в подчинении тимлид и менеджер.</li>
+            <li>Руководил Scrum-командами на разных направлениях АБС — обычно тремя, в пик четырьмя параллельно, всего до 21 человека (разработчики, аналитики, тестировщики); в подчинении тимлид и менеджер.</li>
+            <li>Был точкой принятия решений: снимал блокеры команд и решал спорные вопросы с бизнесом и смежными службами.</li>
             <li>Организовал интеграцию основной банковской системы (АБС, Core Banking) с Налоговым комитетом, которая убрала часть ручной работы.</li>
             <li>Снизил объём ручных операционных процессов примерно на 25%.</li>
             <li>Более 95% релизов в срок без серьёзных сбоев у клиентов.</li>
@@ -671,7 +684,6 @@ a.hchip::after { content: "→"; color: #F0B941; font-size: 18px; margin-left: 2
             <li>Руководил командой из 10 человек (разработчики и тестировщики), с готовым результатом в каждом спринте.</li>
             <li>Сократил ручную отчётность и сверки на 70–90%.</li>
             <li>Помимо управления брал отдельные back-end и front-end задачи — поэтому точнее оцениваю сроки и риски.</li>
-            <li>Сократил переделки и ошибки после выпуска за счёт проработки требований до разработки.</li>
           </ul>
         </div>
       </div>
@@ -681,7 +693,6 @@ a.hchip::after { content: "→"; color: #F0B941; font-size: 18px; margin-left: 2
           <ul>
             <li>Координировал разработку образовательной игры и мобильного приложения против буллинга; исследовал пользователей в 5 школах: 190 учеников, 10 учителей, 30 родителей.</li>
             <li>Запустил экологический проект с нуля до 200+ активных участников в нескольких регионах.</li>
-            <li>Социальная работа: оценка потребностей людей, координация медицинских, юридических и социальных служб.</li>
           </ul>
         </div>
       </div>
@@ -696,8 +707,8 @@ a.hchip::after { content: "→"; color: #F0B941; font-size: 18px; margin-left: 2
     <div class="principles">
       <div class="principle"><h3>Задача и срок вместо микроконтроля</h3><p>Команда сама решает возникающие препятствия и приходит ко мне, когда нужно решение.</p></div>
       <div class="principle"><h3>Делегирую всё, что можно</h3><p>Чтобы самому заниматься тем, что сильнее всего влияет на результат.</p></div>
-      <div class="principle"><h3>Защищаю команду</h3><p>Добиваюсь для людей лучших условий, вплоть до разговора один на один с руководством.</p></div>
-      <div class="principle"><h3>Развиваю людей</h3><p>Помогаю каждому расти по его карьерному треку и веду наставничество двух Product Owner банка.</p></div>
+      <div class="principle"><h3>Иду за команду до конца</h3><p>Добиваюсь для людей лучших условий и мотивации. Они знают, что я за них, — и сами выкладываются на результат.</p></div>
+      <div class="principle"><h3>Развиваю людей</h3><p>Помогаю каждому расти по его карьерному треку.</p></div>
       <div class="principle"><h3>Договорённость — с результатом и датой</h3><p>В работе с другими командами «в процессе» — не статус. К сроку должен быть конкретный результат.</p></div>
       <div class="principle perk"><img src="img/tshirt.jpg" alt="Брендированная футболка команды: Эсхата Loyalty, на спине Loyalty builds value" width="1280" height="777" loading="lazy"><h3>Своя футболка команды — единственная в банке</h3><p>Добился для «Лояльности» собственной фирменной футболки: «Loyalty builds value. Доверие. Выгода. Отношения». Вроде бы мелочь, но для команды это знак: её ценят, и это видит весь банк.</p></div>
     </div>
@@ -730,39 +741,39 @@ a.hchip::after { content: "→"; color: #F0B941; font-size: 18px; margin-left: 2
       <article class="pcard">
         <div class="pvis pvis-server"><svg viewBox="0 0 400 250" role="img" aria-label="Домашний сервер → Cloudflare Tunnel → melibaev.com, tajhoney.tj">
   <defs>
-    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#174A3A"/><stop offset="1" stop-color="#0E2E24"/></linearGradient>
-    <linearGradient id="srv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A6B55"/><stop offset="1" stop-color="#1D5242"/></linearGradient>
-    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#6CC9A6" stop-opacity=".35"/><stop offset="1" stop-color="#6CC9A6" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#007A4D"/><stop offset="1" stop-color="#004D33"/></linearGradient>
+    <linearGradient id="srv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#13A05A"/><stop offset="1" stop-color="#0B8049"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#5FD99A" stop-opacity=".35"/><stop offset="1" stop-color="#5FD99A" stop-opacity="0"/></radialGradient>
   </defs>
   <rect width="400" height="250" fill="url(#sbg)"/>
   <circle cx="95" cy="135" r="95" fill="url(#glow)"/>
   <!-- сервер -->
   <g transform="translate(48 70)">
-    <rect width="94" height="30" rx="7" fill="url(#srv)" stroke="#6CC9A6" stroke-opacity=".5"/>
-    <rect y="36" width="94" height="30" rx="7" fill="url(#srv)" stroke="#6CC9A6" stroke-opacity=".5"/>
-    <rect y="72" width="94" height="30" rx="7" fill="url(#srv)" stroke="#6CC9A6" stroke-opacity=".5"/>
+    <rect width="94" height="30" rx="7" fill="url(#srv)" stroke="#5FD99A" stroke-opacity=".5"/>
+    <rect y="36" width="94" height="30" rx="7" fill="url(#srv)" stroke="#5FD99A" stroke-opacity=".5"/>
+    <rect y="72" width="94" height="30" rx="7" fill="url(#srv)" stroke="#5FD99A" stroke-opacity=".5"/>
     <g fill="#F0B941"><circle cx="15" cy="15" r="3.5"/><circle cx="15" cy="51" r="3.5"/><circle cx="15" cy="87" r="3.5"/></g>
-    <g fill="#6CC9A6"><circle cx="27" cy="15" r="3.5"/><circle cx="27" cy="51" r="3.5"/><circle cx="27" cy="87" r="3.5"/></g>
-    <g stroke="#CFE7DD" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"><path d="M44 15h36M44 51h36M44 87h36"/></g>
-    <text x="47" y="124" text-anchor="middle" font-family="Golos Text, system-ui, sans-serif" font-size="12" fill="#CFE7DD">Домашний сервер</text>
+    <g fill="#5FD99A"><circle cx="27" cy="15" r="3.5"/><circle cx="27" cy="51" r="3.5"/><circle cx="27" cy="87" r="3.5"/></g>
+    <g stroke="#D6F2E2" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"><path d="M44 15h36M44 51h36M44 87h36"/></g>
+    <text x="47" y="124" text-anchor="middle" font-family="Golos Text, system-ui, sans-serif" font-size="12" fill="#D6F2E2">Домашний сервер</text>
   </g>
   <!-- туннель -->
   <path d="M146 121 C 185 121, 190 92, 228 92" fill="none" stroke="#F0B941" stroke-width="2.5" stroke-dasharray="6 6"/>
   <g transform="translate(228 70)">
     <path d="M18 44 a16 16 0 0 1 4-31 a22 22 0 0 1 41 5 a14 14 0 0 1 3 26 z" fill="#F3F6F3"/>
-    <rect x="32" y="22" width="16" height="13" rx="3" fill="#1F6B52"/>
-    <path d="M35 22v-4a5 5 0 0 1 10 0v4" fill="none" stroke="#1F6B52" stroke-width="2.6"/>
-    <text x="42" y="62" text-anchor="middle" font-family="Golos Text, system-ui, sans-serif" font-size="11" fill="#CFE7DD">Cloudflare Tunnel</text>
+    <rect x="32" y="22" width="16" height="13" rx="3" fill="#006341"/>
+    <path d="M35 22v-4a5 5 0 0 1 10 0v4" fill="none" stroke="#006341" stroke-width="2.6"/>
+    <text x="42" y="62" text-anchor="middle" font-family="Golos Text, system-ui, sans-serif" font-size="11" fill="#D6F2E2">Cloudflare Tunnel</text>
   </g>
   <!-- сайты -->
-  <path d="M296 102 C 318 102, 318 160, 300 170 M296 102 C 330 102, 335 200, 300 206" fill="none" stroke="#6CC9A6" stroke-opacity=".7" stroke-width="2"/>
-  <g font-family="Golos Text, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#12392D">
-    <rect x="236" y="158" width="128" height="26" rx="13" fill="#E2EFE8"/><text x="300" y="175" text-anchor="middle">melibaev.com</text>
-    <rect x="236" y="193" width="128" height="26" rx="13" fill="#E2EFE8"/><text x="300" y="210" text-anchor="middle">tajhoney.tj</text>
+  <path d="M296 102 C 318 102, 318 160, 300 170 M296 102 C 330 102, 335 200, 300 206" fill="none" stroke="#5FD99A" stroke-opacity=".7" stroke-width="2"/>
+  <g font-family="Golos Text, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#006341">
+    <rect x="236" y="158" width="128" height="26" rx="13" fill="#E0F2E7"/><text x="300" y="175" text-anchor="middle">melibaev.com</text>
+    <rect x="236" y="193" width="128" height="26" rx="13" fill="#E0F2E7"/><text x="300" y="210" text-anchor="middle">tajhoney.tj</text>
   </g>
   <!-- плашка -->
   <rect x="24" y="20" width="148" height="26" rx="13" fill="#F0B941"/>
-  <text x="98" y="37" text-anchor="middle" font-family="Golos Text, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#12392D">0 открытых портов</text>
+  <text x="98" y="37" text-anchor="middle" font-family="Golos Text, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#006341">0 открытых портов</text>
 </svg></div>
         <div class="pbody">
           <p class="soon-tag live">Работает</p>
@@ -775,7 +786,7 @@ a.hchip::after { content: "→"; color: #F0B941; font-size: 18px; margin-left: 2
     <div>
       <h2 class="col-h">Навыки</h2>
       <dl class="skills">
-        <dt>Управление</dt><dd>Несколько параллельных проектов и команд, Agile, Scrum и SAFe, планирование релизов, риски, делегирование, развитие людей, работа с топ-менеджментом.</dd>
+        <dt>Управление</dt><dd>Несколько параллельных проектов и команд, Agile, Scrum и SAFe, дорожная карта (roadmap), планирование релизов, бюджет, риски, работа со стейкхолдерами, делегирование, развитие людей, работа с топ-менеджментом.</dd>
         <dt>Продукт и экономика</dt><dd>Discovery, проверка гипотез, приоритизация, метрики: активные пользователи (MAU), удержание, стоимость привлечения (CAC), новые клиенты (NTB) и продукты (NTP), активная клиентская база, P&amp;L продукта, основы A/B-тестов.</dd>
         <dt>Техника</dt><dd>Опыт back-end задач на Golang, SQL, Flutter (базово), архитектурные документы (ADR, C4), ИИ-инструменты разработки, Jira, Notion, Figma, Miro.</dd>
         <dt>Языки</dt><dd>Таджикский родной, русский свободно, английский B2.</dd>
@@ -788,7 +799,7 @@ a.hchip::after { content: "→"; color: #F0B941; font-size: 18px; margin-left: 2
         <li><span class="edu-deg">Второе высшее</span><span class="edu-years">2026 — сейчас</span><strong>Программное обеспечение и разработка ПО</strong><em>Таджикский технический университет имени академика М. С. Осими</em></li>
         <li><span class="edu-deg">Магистратура</span><span class="edu-years">2018 — 2020</span><strong>Социальная работа</strong><em>Таджикский национальный университет</em></li>
         <li><span class="edu-deg">Бакалавриат</span><span class="edu-years">2011 — 2018</span><strong>Менеджмент</strong><em>Российский государственный гидрометеорологический университет, Санкт-Петербург</em></li>
-        <li><span class="edu-deg">Курс</span><strong>AI Product Manager</strong><em>Управление AI-продуктами и внедрение ML-решений</em></li>
+        <li><span class="edu-deg">Курс</span><strong>AI Product Manager</strong><em>AI Academy и AI Factory: управление AI-продуктами и внедрение ML-решений</em></li>
       </ol>
     </div>
   </div>
@@ -830,7 +841,9 @@ a.hchip::after { content: "→"; color: #F0B941; font-size: 18px; margin-left: 2
   function countUp(el) {
     if (reduce || !el.dataset.count) return;
     const to = +el.dataset.count, pre = el.dataset.prefix || "", suf = el.dataset.suffix || "";
-    const final = pre + to + suf;
+    const dec = +(el.dataset.dec || 0), sep = document.documentElement.lang === "ru" ? "," : ".";
+    const fmt = v => (dec ? v.toFixed(dec) : String(Math.round(v))).replace(".", sep);
+    const final = pre + fmt(to) + suf;
     el.textContent = final;
     el.style.display = "inline-block";
     el.style.minWidth = el.getBoundingClientRect().width + "px";
@@ -838,7 +851,7 @@ a.hchip::after { content: "→"; color: #F0B941; font-size: 18px; margin-left: 2
     cancelAnimationFrame(el._raf);
     (function tick(now) {
       const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 4);
-      el.textContent = pre + Math.round(to * e) + suf;
+      el.textContent = pre + fmt(to * e) + suf;
       if (k < 1) el._raf = requestAnimationFrame(tick); else el.textContent = final;
     })(t0);
   }
