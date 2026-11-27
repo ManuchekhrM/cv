@@ -435,7 +435,7 @@ footer { padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
 @media (max-width: 860px) { .proj { grid-template-columns: 1fr; padding: 20px; } }
 
 /* Свои проекты — три карточки в ряд */
-.projects { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
+.projects { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
 .pcard { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; overflow: hidden; scroll-margin-top: 90px; }
 .pvis { display: block; aspect-ratio: 16 / 10; overflow: hidden; background: var(--pine-soft); }
 .pvis > img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
@@ -449,6 +449,7 @@ footer { padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
 .pbody .soon-tag { align-self: flex-start; background: var(--pine-soft); }
 .pbody .tags { margin-top: auto; padding-top: 12px; }
 .pbody .proj-link { margin-top: 12px; font-weight: 600; color: var(--pine-ink); }
+@media (max-width: 1180px) { .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 960px) { .projects { grid-template-columns: 1fr; } .pvis { aspect-ratio: 16 / 9; } }
 
 /* «5+ лет» на первом экране */
@@ -497,6 +498,8 @@ a.hchip::after { content: "→"; color: #F0B941; font-size: 18px; margin-left: 2
 /* Низ первого экрана: белый текст */
 .hcard .role, .hcard .lead { color: #FFFFFF; text-shadow: 0 1px 4px rgba(0,50,32,.7); }
 @media (min-width: 1001px) { .hcard .lead { margin-bottom: 14px; } .hcard .hbottom { gap: 6px; } }
+
+
 </style>
 </head>
 <body>
@@ -556,12 +559,16 @@ a.hchip::after { content: "→"; color: #F0B941; font-size: 18px; margin-left: 2
           <li>I own the P&amp;L and customer acquisition cost of the loyalty program.</li>
           <li>Based on data and research, I decide which mechanics to keep, cut or scale.</li>
           <li>Present new product mechanics, their economics and internal regulations to the Management Board and secure approval.</li>
+          <li>Build the business case for large budgets on initiatives: impact, costs and payback.</li>
+          <li>Built a model that calculates the product’s costs, savings and run-rate (RR) on real data.</li>
         </ul>
       </div>
       <div class="panel" role="tabpanel" id="p-code" aria-labelledby="t-code">
         <div class="big"><span data-count="145">145</span><small>automated tests in my own app</small></div>
         <ul>
           <li>Took on selected back-end tasks for the partner platform at Alif Bank.</li>
+          <li>AI ambassador at Eskhata Bank.</li>
+          <li>Run customer research with prototypes we build with AI — testing ideas with customers before development.</li>
           <li>Building my own mobile app in Flutter with AI tools.</li>
           <li>I speak the architects’ language: ADR, C4, service design.</li>
           <li>Set up my own server that runs this website and the TajHoney online store.</li>
@@ -585,6 +592,10 @@ a.hchip::after { content: "→"; color: #F0B941; font-size: 18px; margin-left: 2
       <div class="result reveal from-right"><b data-count="14" data-suffix="%">14%</b><div>of the cashback budget saved: found purchases where the bank paid cashback with no return and changed the accrual rules<span>Eskhata Bank</span></div></div>
       <div class="result reveal from-left"><b data-count="2" data-prefix="×">×2</b><div>faster onboarding of partner merchants to Alif Business<span>Alif Bank</span></div></div>
       <div class="result reveal from-right"><b data-count="100" data-suffix="%">100%</b><div>of the quarter’s strategic initiatives delivered on time<span>Eskhata Bank</span></div></div>
+      <div class="result reveal from-left"><b data-count="200" data-prefix="+" data-suffix="%">+200%</b><div>“Refer and Earn” participants in the first month after launching invitations from money transfers<span>Eskhata Bank</span></div></div>
+      <div class="result reveal from-right"><b data-count="94.7" data-dec="1" data-suffix="%">94.7%</b><div>of customers are satisfied with “Refer and Earn”, measured by the in-app CSAT survey we introduced<span>Eskhata Bank</span></div></div>
+      <div class="result reveal from-left"><b data-count="126" data-suffix="%">126%</b><div>team PI predictability for the quarter: delivered more than planned<span>Eskhata Bank</span></div></div>
+      <div class="result reveal from-right"><b>60→86%</b><div>team process maturity: how we run work by the methodology<span>Eskhata Bank</span></div></div>
     </div>
     <div class="award reveal">
       <img src="img/award.jpg" alt="“Best Feature 2025” award and Eskhata Bank diploma for Wake up bonus" width="1024" height="768" loading="lazy">
@@ -596,7 +607,11 @@ a.hchip::after { content: "→"; color: #F0B941; font-size: 18px; margin-left: 2
     </div>
     <div class="mentor reveal">
       <b>2 PO</b>
-      <div><h3>Mentoring two Product Owners</h3><p>I help Product Owners from other teams grow on the business and technical side so they can run their products confidently on their own.</p></div>
+      <div><h3>Mentoring two Product Owners</h3><p>I help Product Owners from other teams grow on the business and technical side so they can run their products confidently on their own. I run the “Product Workshop”: sessions where the bank’s Product Owners present their cases and share experience.</p></div>
+    </div>
+    <div class="mentor reveal">
+      <b>AI</b>
+      <div><h3>AI ambassador at Eskhata Bank</h3><p>I promote AI tools in teams’ day-to-day work. We test ideas on prototypes built with AI before development starts. I build products with AI myself: a mobile app, an online store and the Tartib kanban board, where AI agents pick up tasks.</p></div>
     </div>
   </div>
 </section>
@@ -651,12 +666,15 @@ a.hchip::after { content: "→"; color: #F0B941; font-size: 18px; margin-left: 2
         <div class="body">
           <ul>
             <li>Lead a team of 11: developers (back end, CFT core banking platform, iOS and Android), QA engineer, designer, business and data analysts, product development manager; a manager and the analysts report to me. We own everything that keeps customers with the bank: cashback, bonuses, “Refer and Earn”, in-app gamification and tailored terms for customer segments.</li>
-            <li>Mentor two Product Owners from other teams.</li>
-            <li>On my own initiative introduced quarter-ahead planning — all of the quarter’s strategic initiatives were delivered on time.</li>
-            <li>Relaunched “Refer and Earn” based on customer research: the number of inviters grew 5.6×, visits to the program 2.8×, and the share of visitors who invited a friend rose from 9.6% to 19.1%. Launched individual promo codes for partner companies to bring each other customers.</li>
+            <li>Mentor two Product Owners from other teams; run the “Product Workshop”, where the bank’s product people share experience and cases.</li>
+            <li>AI ambassador at the bank: promote AI tools in teams’ day-to-day work.</li>
+            <li>On my own initiative introduced quarter-ahead planning — all of the quarter’s strategic initiatives were delivered on time; team process maturity grew from 60% to 86%, PI predictability reached 126%.</li>
+            <li>Relaunched “Refer and Earn” based on customer research: the number of inviters grew 5.6×, visits to the program 2.8×, and the share of visitors who invited a friend rose from 9.6% to 19.1%; participants grew by 200% in the first month, customer satisfaction with the program is 94.7%. Launched individual promo codes for partner companies to bring each other customers.</li>
             <li>Run the loyalty program’s economics: budget planning, P&amp;L and customer acquisition cost (CAC); find savings that make terms better for customers, not worse; decide which mechanics to keep, cut or scale. Cut the cashback budget by 14% by finding purchases where the bank paid cashback with no return and changing the accrual rules by purchase category.</li>
+            <li>Moved cashback accrual from the core banking system to our in-house service: a single bonus balance in the app and monthly payouts.</li>
+            <li>Build the business case for large initiative budgets; built a model that calculates the product’s costs, savings and run-rate (RR) on real data.</li>
             <li>On my own initiative wrote the bank-wide internal regulation on cashback; aligned “Refer and Earn” with the operational risk team.</li>
-            <li>Built pre-development customer research (Discovery): in-branch surveys, observing branch operations, Jobs-to-be-Done, hypothesis testing.</li>
+            <li>Built pre-development customer research (Discovery): in-branch surveys, observing branch operations, Jobs-to-be-Done, hypothesis testing, research with prototypes we build with AI; introduced a regular in-app customer satisfaction survey (CSAT).</li>
             <li>Align priorities across development teams bank-wide so shared tasks get solved fast.</li>
             <li>Run joint projects with neighboring products in our area (deposits, cards, partner programs) and bank functions: core banking system, mobile app, risk, legal, branches.</li>
             <li>Own the product side of the bank’s in-house loyalty platform, built to replace external solutions: cashback module, admin panel, database.</li>
@@ -782,13 +800,35 @@ a.hchip::after { content: "→"; color: #F0B941; font-size: 18px; margin-left: 2
           <div class="tags"><span>Ubuntu</span><span>Docker</span><span>Cloudflare</span></div>
         </div>
       </article>
+      <article class="pcard">
+        <div class="pvis pvis-server" style="background:#F2F4F3"><svg viewBox="0 0 400 250" role="img" aria-label="Tartib logo: a kanban board with a Done column">
+  <rect width="400" height="250" fill="#F2F4F3"/>
+  <g transform="translate(200 112) scale(.62) translate(-200 -150)">
+    <rect x="58" y="10" width="284" height="284" rx="64" fill="#FAFBFA" stroke="#E3E8E5"/>
+    <path d="M108 222 C 96 222, 88 212, 88 198 V 112 C 88 92, 100 82, 120 79 L 268 55 C 284 53, 298 64, 298 80 V 96" fill="none" stroke="#1E272B" stroke-width="13" stroke-linecap="round"/>
+    <rect x="116" y="112" width="54" height="102" rx="13" fill="#B3B8BA"/>
+    <rect x="176" y="107" width="54" height="107" rx="13" fill="#A4AAAD"/>
+    <rect x="236" y="98" width="62" height="116" rx="14" fill="#1DB954"/>
+    <g fill="#EEF1F2"><rect x="124" y="132" width="38" height="12" rx="6"/><rect x="124" y="152" width="38" height="12" rx="6"/><rect x="184" y="127" width="38" height="12" rx="6"/><rect x="184" y="147" width="38" height="12" rx="6"/></g>
+    <g fill="#E3F8EA"><rect x="245" y="113" width="44" height="13" rx="6.5"/><rect x="245" y="134" width="44" height="13" rx="6.5"/></g>
+    <path d="M253 177 l 10 10 l 18 -19" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="200" y="222" text-anchor="middle" font-family="Unbounded, Golos Text, system-ui, sans-serif" font-size="30" font-weight="700" letter-spacing="2" fill="#1E272B">TARTIB</text>
+</svg></div>
+        <div class="pbody">
+          <p class="soon-tag live">In daily use</p>
+          <h3>Tartib</h3>
+          <p>Personal kanban board: tasks for myself and for AI agents, plus notes, in one place. An agent picks up its task, does it and hands it to me for review.</p>
+          <div class="tags"><span>Kanban</span><span>AI agents</span><span>Telegram bot</span></div>
+        </div>
+      </article>
     </div>
     <div>
       <h2 class="col-h">Skills</h2>
       <dl class="skills">
         <dt>Management</dt><dd>Multiple parallel projects and teams, Agile, Scrum and SAFe, roadmapping, release planning, budgeting, risk management, stakeholder management, delegation, people development, working with senior management.</dd>
         <dt>Product and economics</dt><dd>Discovery, hypothesis testing, prioritization, metrics: monthly active users (MAU), retention, customer acquisition cost (CAC), new-to-bank (NTB) and new-to-product (NTP) customers, active customer base, product P&amp;L, A/B testing basics.</dd>
-        <dt>Tech</dt><dd>Hands-on back-end tasks in Golang, SQL, Flutter (basic), architecture documents (ADR, C4), AI development tools, Jira, Notion, Figma, Miro.</dd>
+        <dt>Tech</dt><dd>Hands-on back-end tasks in Golang, SQL, Flutter (basic), architecture documents (ADR, C4), AI development tools, AI prototyping, AI agents, Jira, Notion, Figma, Miro.</dd>
         <dt>Languages</dt><dd>Tajik — native, Russian — fluent, English — B2.</dd>
         <dt>Leadership outside work</dt><dd>President of the International Students’ Council, RSHU, 2013–2017. Head of the Culture and Media sectors, Association of International Students, St. Petersburg, 2014–2017.</dd>
       </dl>
